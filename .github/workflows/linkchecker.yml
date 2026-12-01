@@ -7,19 +7,15 @@ jobs:
     name: Install and run link checker
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Set Node.js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: 24
 
       - name: Install yarn dependencies
-        uses: borales/actions-yarn@v4
-        with:
-          cmd: install # runs `yarn install`
+        run: npx --yes yarn@1.22.22 install --frozen-lockfile
 
       - name: Run link checker
-        uses: borales/actions-yarn@v5
-        with:
-          cmd: run ci-link
+        run: npx --yes yarn@1.22.22 run ci-link
