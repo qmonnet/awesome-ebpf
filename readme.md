@@ -337,6 +337,7 @@ If you are new to eBPF, you may want to try the links described as "introduction
 - [kyanos](https://github.com/hengyoush/kyanos) - Kyanos is an eBPF-based network issue analysis tool that enables you to capture network requests, such as HTTP, Redis, and MySQL requests.
 - [eTraceGen](https://github.com/bhanuprakasheagala/eTraceGen-eBPFEventTelemetryEngine) - eTraceGen is a Linux telemetry engine built with eBPF and Modern C++ that captures kernel-level events for processes, files, system calls, and network with a modular pipeline for decoding, enrichment, filtering, and JSON output.
 - [sip-exporter](https://github.com/aibudaevv/sip-exporter) - Uses an eBPF socket filter with AF_PACKET on a privileged Linux host to select host-observed IPv4/UDP SIP and SDP-correlated RTP/RTCP, with export of Prometheus metrics, and Grafana dashboards.
+- [Netdata eBPF collector](https://github.com/netdata/netdata/tree/master/src/collectors/ebpf.plugin) - eBPF collector of the Netdata monitoring agent for kernel-level process, file, socket, DNS, page cache, directory cache, mount and OOM-kill monitoring, with optional per-application and per-cgroup breakdowns.
 
 ### Security
 
