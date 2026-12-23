@@ -195,6 +195,7 @@ If you are new to eBPF, you may want to try the links described as "introduction
 - [Inspektor Gadget - Hello world gadget](https://inspektor-gadget.io/docs/latest/gadget-devel/hello-world-gadget) - An introductory guide to writing image-based eBPF gadgets and sharing them via OCI registries.
 - [Inspektor Gadget - Hello world gadget with Wasm](https://inspektor-gadget.io/docs/latest/gadget-devel/hello-world-gadget-wasm) - An introductory guide to writing image-based eBPF gadgets and performing post-processing with WASM.
 - [ebpf.io labs](https://ebpf.io/labs/) - List of community developed labs.
+- [An eBPF execve sensor and a getdents64 process hider](https://ahmedmemon.io/posts/hands-on-ebpf-for-security-execve-sensor/) - A CO-RE libbpf execve sensor with a ring buffer, its execveat and argv blind spots, and a 60-line getdents64 process hider.
 
 ## Examples
 
