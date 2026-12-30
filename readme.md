@@ -352,7 +352,7 @@ If you are new to eBPF, you may want to try the links described as "introduction
 - [BPFJailer](https://github.com/gen0sec/bpfjailer) - BpfJailer is an eBPF-based process jailing system that provides mandatory access control (MAC) for Linux.
 - [Bombini](https://github.com/bombinisecurity/bombini) - An eBPF-based security agent written entirely in Rust using the [Aya](https://github.com/aya-rs/aya) library and built on LSM (Linux Security Module) BPF hooks.
 - [owLSM](https://github.com/Cybereason-Public/owLSM) - Open source agent that implements a stateful Sigma rules engine focused on monitoring and prevention using eBPF LSM.
-- [Inner Warden](https://github.com/InnerWarden/innerwarden) - A self-defending security agent for Linux and macOS that uses eBPF with 22 kernel hooks (tracepoints, kprobes, LSM, XDP) via the Aya library for real-time threat detection, automated response, and AI-powered triage.
+- [Inner Warden](https://innerwarden.com) - Runtime security for AI agents. On Linux, eBPF LSM programs written in Rust with [Aya](https://github.com/aya-rs/aya) refuse program execution, secret reads and network connections that an agent was not authorised for, before they take effect (paid tier, proprietary). The free [Community tier](https://github.com/InnerWarden/inner-warden) (Apache-2.0) screens agent commands and tool calls.
 - [Rustinel](https://github.com/Karib0u/rustinel) - Open-source endpoint detection engine using eBPF on Linux and ETW on Windows, with Sigma, YARA, and IOC detections.
 - [kguardian](https://github.com/kguardian-dev/kguardian) - A Kubernetes tool leveraging eBPF for advanced Kubernetes security, auto-generating Network Policies, Seccomp profiles, and more.
 
